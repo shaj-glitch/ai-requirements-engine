@@ -1,0 +1,19 @@
+Build an employee leave management system.
+
+Employees should be able to:
+- view their leave balance
+- apply for leave
+- cancel a pending leave request
+- see the status of their requests
+
+Managers should be able to:
+- view requests from their team
+- approve or reject requests
+- provide a rejection reason
+
+HR should be able to:
+- configure leave types
+- configure leave policies
+- generate leave reports
+
+Employees should receive confirmation after submitting a leave request.
